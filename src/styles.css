@@ -1,0 +1,322 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Lex Excelsior Moot Court Society — design system
+ * Palette: deep navy / charcoal / oxblood base, restrained antique-gold accent.
+ * Type: Cormorant Garamond (display serif) + Inter (body sans).
+ */
+
+@theme inline {
+  --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+  --radius-3xl: 10px;
+  --radius-4xl: 12px;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-ink: var(--ink);
+  --color-ink-deep: var(--ink-deep);
+  --color-oxblood: var(--oxblood);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-parchment: var(--parchment);
+  --color-hairline: var(--hairline);
+}
+
+:root {
+  --radius: 3px;
+
+  /* Base */
+  --ink-deep: oklch(0.16 0.032 265);
+  --ink: oklch(0.213 0.036 265);
+  --oxblood: oklch(0.31 0.093 20);
+  --gold: oklch(0.78 0.104 84);
+  --gold-soft: oklch(0.86 0.062 88);
+  --parchment: oklch(0.965 0.008 85);
+  --hairline: oklch(0.78 0.104 84 / 22%);
+
+  --background: oklch(0.16 0.032 265);
+  --foreground: oklch(0.95 0.008 85);
+  --card: oklch(0.199 0.034 265);
+  --card-foreground: oklch(0.95 0.008 85);
+  --popover: oklch(0.185 0.033 265);
+  --popover-foreground: oklch(0.95 0.008 85);
+  --primary: oklch(0.78 0.104 84);
+  --primary-foreground: oklch(0.16 0.032 265);
+  --secondary: oklch(0.24 0.036 265);
+  --secondary-foreground: oklch(0.95 0.008 85);
+  --muted: oklch(0.24 0.036 265);
+  --muted-foreground: oklch(0.73 0.017 265);
+  --accent: oklch(0.31 0.093 20);
+  --accent-foreground: oklch(0.96 0.008 85);
+  --destructive: oklch(0.58 0.192 25);
+  --destructive-foreground: oklch(0.97 0.008 85);
+  --border: oklch(0.98 0.01 85 / 12%);
+  --input: oklch(0.98 0.01 85 / 16%);
+  --ring: oklch(0.78 0.104 84 / 55%);
+
+  --shadow-editorial: 0 24px 60px -28px oklch(0 0 0 / 70%);
+  --shadow-lifted:
+    0 32px 70px -30px oklch(0 0 0 / 78%), 0 0 0 1px oklch(0.78 0.104 84 / 26%);
+  --gradient-veil: linear-gradient(
+    180deg,
+    oklch(0.16 0.032 265 / 0%) 0%,
+    oklch(0.16 0.032 265 / 55%) 55%,
+    oklch(0.16 0.032 265 / 96%) 100%
+  );
+  --gradient-gold: linear-gradient(
+    100deg,
+    oklch(0.7 0.09 70),
+    oklch(0.88 0.09 92),
+    oklch(0.72 0.09 72)
+  );
+}
+
+/* Single institutional theme: .dark mirrors :root so tokens never invert. */
+.dark {
+  --background: oklch(0.16 0.032 265);
+  --foreground: oklch(0.95 0.008 85);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    line-height: 1.05;
+  }
+
+  ::selection {
+    background: oklch(0.78 0.104 84 / 30%);
+  }
+}
+
+/* ---------- Texture & ornament utilities ---------- */
+
+@utility grain {
+  position: relative;
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@utility fluted {
+  background-image: repeating-linear-gradient(
+    90deg,
+    oklch(0.98 0.01 85 / 5%) 0px,
+    oklch(0.98 0.01 85 / 5%) 1px,
+    transparent 1px,
+    transparent 76px
+  );
+}
+
+@utility mesh-veil {
+  background-image:
+    radial-gradient(
+      60% 55% at 12% 8%,
+      oklch(0.31 0.093 20 / 40%) 0%,
+      transparent 62%
+    ),
+    radial-gradient(
+      50% 45% at 92% 18%,
+      oklch(0.78 0.104 84 / 12%) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      70% 60% at 50% 105%,
+      oklch(0.24 0.05 265 / 70%) 0%,
+      transparent 70%
+    );
+}
+
+@utility rule-gold {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    oklch(0.78 0.104 84 / 55%),
+    transparent
+  );
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+@utility link-underline {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  &:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+@utility card-lift {
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.5s ease;
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lifted);
+    border-color: oklch(0.78 0.104 84 / 45%);
+  }
+}
+
+@utility text-gilt {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility veil-bottom {
+  background-image: var(--gradient-veil);
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes lex-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lex-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1.06);
+  }
+  50% {
+    transform: translate3d(-1.5%, -1.2%, 0) scale(1.11);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.06);
+  }
+}
+
+@keyframes lex-sheen {
+  0% {
+    opacity: 0.25;
+    transform: translateX(-18%);
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0.25;
+    transform: translateX(18%);
+  }
+}
+
+@utility animate-rise {
+  animation: lex-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility animate-drift {
+  animation: lex-drift 34s ease-in-out infinite;
+}
+
+@utility animate-sheen {
+  animation: lex-sheen 16s ease-in-out infinite;
+}
+
+@utility reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  &[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
