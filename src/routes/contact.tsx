@@ -106,8 +106,12 @@ function Contact() {
                     <p className="text-[10px] tracking-[0.26em] text-gold uppercase">
                       {desk.desk}
                     </p>
-                    <h3 className="mt-4 font-display text-2xl">{desk.person}</h3>
-                    <p className="mt-2 text-sm text-muted-foreground">{desk.note}</p>
+                    <h3 className="mt-4 font-display text-2xl">
+                      {desk.person}
+                    </h3>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      {desk.note}
+                    </p>
                     <a
                       href={`mailto:${desk.email}`}
                       className="link-underline mt-5 inline-block text-sm text-foreground/85"

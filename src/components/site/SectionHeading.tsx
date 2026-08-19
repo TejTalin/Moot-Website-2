@@ -33,7 +33,9 @@ export function SectionHeading({
         )}
       />
       {intro ? (
-        <p className="mt-6 text-base leading-relaxed text-muted-foreground">{intro}</p>
+        <p className="mt-6 text-base leading-relaxed text-muted-foreground">
+          {intro}
+        </p>
       ) : null}
     </Reveal>
   );

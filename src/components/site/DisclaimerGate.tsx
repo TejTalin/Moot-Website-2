@@ -53,9 +53,10 @@ export function DisclaimerGate() {
 
           <div className="mt-7 space-y-4 text-sm leading-relaxed text-muted-foreground">
             <p>
-              The Bar Council of India does not permit advertisement or solicitation by
-              advocates or bodies associated with the legal profession. By proceeding
-              further, you acknowledge and confirm that:
+              The Bar Council of India does not permit advertisement or
+              solicitation by advocates or bodies associated with the legal
+              profession. By proceeding further, you acknowledge and confirm
+              that:
             </p>
             <ul className="space-y-3">
               {[
@@ -66,7 +67,10 @@ export function DisclaimerGate() {
                 "The Society accepts no liability for any action taken on the basis of the material published here, and any reliance placed on such material is entirely at your own risk.",
               ].map((item) => (
                 <li key={item} className="flex gap-3">
-                  <span aria-hidden="true" className="mt-2 h-px w-4 shrink-0 bg-gold/70" />
+                  <span
+                    aria-hidden="true"
+                    className="mt-2 h-px w-4 shrink-0 bg-gold/70"
+                  />
                   <span>{item}</span>
                 </li>
               ))}

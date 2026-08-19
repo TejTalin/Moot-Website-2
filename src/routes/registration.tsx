@@ -28,19 +28,35 @@ export const Route = createFileRoute("/registration")({
 });
 
 const schema = z.object({
-  teamName: z.string().trim().min(3, "Team name must be at least 3 characters").max(80),
-  institution: z.string().trim().min(3, "Enter the full name of your institution").max(120),
+  teamName: z
+    .string()
+    .trim()
+    .min(3, "Team name must be at least 3 characters")
+    .max(80),
+  institution: z
+    .string()
+    .trim()
+    .min(3, "Enter the full name of your institution")
+    .max(120),
   competition: z.string().min(1, "Select a competition"),
   speakerOne: z.string().trim().min(3, "Enter the speaker's full name").max(80),
   speakerTwo: z.string().trim().min(3, "Enter the speaker's full name").max(80),
-  researcher: z.string().trim().min(3, "Enter the researcher's full name").max(80),
+  researcher: z
+    .string()
+    .trim()
+    .min(3, "Enter the researcher's full name")
+    .max(80),
   email: z.string().trim().email("Enter a valid institutional email").max(160),
   phone: z
     .string()
     .trim()
     .regex(/^[0-9+\s-]{10,15}$/, "Enter a valid contact number"),
   memorial: z.string().trim().min(1, "Attach the memorial file"),
-  notes: z.string().trim().max(500, "Please keep notes under 500 characters").optional(),
+  notes: z
+    .string()
+    .trim()
+    .max(500, "Please keep notes under 500 characters")
+    .optional(),
   declaration: z.literal(true, {
     errorMap: () => ({ message: "You must confirm the declaration" }),
   }),
@@ -97,7 +113,9 @@ function Registration() {
     (touched[key] || submitted) && errors[key] ? errors[key] : undefined;
 
   const valid = (key: keyof FormValues) =>
-    (touched[key] || submitted) && !errors[key] && String(values[key]).length > 0;
+    (touched[key] || submitted) &&
+    !errors[key] &&
+    String(values[key]).length > 0;
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -106,7 +124,9 @@ function Registration() {
       toast.error("Please correct the highlighted fields before submitting.");
       return;
     }
-    toast.success("Entry received. A provisional team code will reach you by email.");
+    toast.success(
+      "Entry received. A provisional team code will reach you by email.",
+    );
     setValues(initial);
     setTouched({});
     setSubmitted(false);
@@ -144,7 +164,9 @@ function Registration() {
                   error={show("institution")}
                   ok={valid("institution")}
                   onChange={(v) => set("institution", v)}
-                  onBlur={() => setTouched((t) => ({ ...t, institution: true }))}
+                  onBlur={() =>
+                    setTouched((t) => ({ ...t, institution: true }))
+                  }
                 />
                 <div className="sm:col-span-2">
                   <FieldShell
@@ -157,7 +179,9 @@ function Registration() {
                       id="competition"
                       value={values.competition}
                       onChange={(e) => set("competition", e.target.value)}
-                      onBlur={() => setTouched((t) => ({ ...t, competition: true }))}
+                      onBlur={() =>
+                        setTouched((t) => ({ ...t, competition: true }))
+                      }
                       className="w-full appearance-none bg-transparent py-3.5 text-sm text-foreground outline-none"
                     >
                       {MOOTS.filter((m) => m.status === "upcoming").map((m) => (
@@ -243,10 +267,12 @@ function Registration() {
                       <Upload className="h-5 w-5 shrink-0 text-gold/70" />
                       <span className="min-w-0">
                         <span className="block truncate text-sm">
-                          {values.memorial || "Attach memorial (PDF, max 12 MB)"}
+                          {values.memorial ||
+                            "Attach memorial (PDF, max 12 MB)"}
                         </span>
                         <span className="block text-xs text-muted-foreground">
-                          Both petitioner and respondent submissions in a single file.
+                          Both petitioner and respondent submissions in a single
+                          file.
                         </span>
                       </span>
                     </span>
@@ -264,7 +290,9 @@ function Registration() {
                       }}
                     />
                   </label>
-                  {show("memorial") ? <ErrorLine message={show("memorial")!} /> : null}
+                  {show("memorial") ? (
+                    <ErrorLine message={show("memorial")!} />
+                  ) : null}
                 </div>
 
                 <div className="sm:col-span-2">
@@ -300,9 +328,9 @@ function Registration() {
                     className="mt-1 h-4 w-4 shrink-0 appearance-none border border-border checked:border-gold checked:bg-gold"
                   />
                   <span className="text-sm leading-relaxed text-muted-foreground">
-                    I declare that all participants are bona fide students of the named
-                    institution and that the memorial submitted is the team's original
-                    work, prepared without external assistance.
+                    I declare that all participants are bona fide students of
+                    the named institution and that the memorial submitted is the
+                    team's original work, prepared without external assistance.
                   </span>
                 </label>
                 {show("declaration") ? (
@@ -341,8 +369,9 @@ function Registration() {
               </ul>
               <div className="rule-gold mt-9" />
               <p className="mt-8 text-xs leading-relaxed text-muted-foreground/80">
-                Queries regarding eligibility should be addressed to the Convenor of
-                Competitions at least seventy-two hours before the closing date.
+                Queries regarding eligibility should be addressed to the
+                Convenor of Competitions at least seventy-two hours before the
+                closing date.
               </p>
             </Reveal>
           </aside>
@@ -352,7 +381,13 @@ function Registration() {
   );
 }
 
-function Fieldset({ legend, children }: { legend: string; children: React.ReactNode }) {
+function Fieldset({
+  legend,
+  children,
+}: {
+  legend: string;
+  children: React.ReactNode;
+}) {
   return (
     <fieldset>
       <legend className="text-[11px] tracking-[0.3em] text-gold uppercase">

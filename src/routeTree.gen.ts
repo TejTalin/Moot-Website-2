@@ -8,210 +8,210 @@
 // You should NOT make any changes in this file as it will be overwritten.
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
-import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AchievementsRouteImport } from './routes/achievements'
-import { Route as CommitteeRouteImport } from './routes/committee'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as GalleryRouteImport } from './routes/gallery'
-import { Route as RegistrationRouteImport } from './routes/registration'
-import { Route as SponsorsRouteImport } from './routes/sponsors'
-import { Route as MootsIndexRouteImport } from './routes/moots.index'
-import { Route as MootsSlugRouteImport } from './routes/moots.$slug'
+import { Route as rootRouteImport } from "./routes/__root";
+import { Route as IndexRouteImport } from "./routes/index";
+import { Route as AchievementsRouteImport } from "./routes/achievements";
+import { Route as CommitteeRouteImport } from "./routes/committee";
+import { Route as ContactRouteImport } from "./routes/contact";
+import { Route as GalleryRouteImport } from "./routes/gallery";
+import { Route as RegistrationRouteImport } from "./routes/registration";
+import { Route as SponsorsRouteImport } from "./routes/sponsors";
+import { Route as MootsIndexRouteImport } from "./routes/moots.index";
+import { Route as MootsSlugRouteImport } from "./routes/moots.$slug";
 
 const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const AchievementsRoute = AchievementsRouteImport.update({
-  id: '/achievements',
-  path: '/achievements',
+  id: "/achievements",
+  path: "/achievements",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const CommitteeRoute = CommitteeRouteImport.update({
-  id: '/committee',
-  path: '/committee',
+  id: "/committee",
+  path: "/committee",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+  id: "/contact",
+  path: "/contact",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const GalleryRoute = GalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
+  id: "/gallery",
+  path: "/gallery",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const RegistrationRoute = RegistrationRouteImport.update({
-  id: '/registration',
-  path: '/registration',
+  id: "/registration",
+  path: "/registration",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const SponsorsRoute = SponsorsRouteImport.update({
-  id: '/sponsors',
-  path: '/sponsors',
+  id: "/sponsors",
+  path: "/sponsors",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const MootsIndexRoute = MootsIndexRouteImport.update({
-  id: '/moots/',
-  path: '/moots/',
+  id: "/moots/",
+  path: "/moots/",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const MootsSlugRoute = MootsSlugRouteImport.update({
-  id: '/moots/$slug',
-  path: '/moots/$slug',
+  id: "/moots/$slug",
+  path: "/moots/$slug",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
-  '/achievements': typeof AchievementsRoute
-  '/committee': typeof CommitteeRoute
-  '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/registration': typeof RegistrationRoute
-  '/sponsors': typeof SponsorsRoute
-  '/moots/$slug': typeof MootsSlugRoute
-  '/moots/': typeof MootsIndexRoute
+  "/": typeof IndexRoute;
+  "/achievements": typeof AchievementsRoute;
+  "/committee": typeof CommitteeRoute;
+  "/contact": typeof ContactRoute;
+  "/gallery": typeof GalleryRoute;
+  "/registration": typeof RegistrationRoute;
+  "/sponsors": typeof SponsorsRoute;
+  "/moots/$slug": typeof MootsSlugRoute;
+  "/moots/": typeof MootsIndexRoute;
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
-  '/achievements': typeof AchievementsRoute
-  '/committee': typeof CommitteeRoute
-  '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/registration': typeof RegistrationRoute
-  '/sponsors': typeof SponsorsRoute
-  '/moots/$slug': typeof MootsSlugRoute
-  '/moots': typeof MootsIndexRoute
+  "/": typeof IndexRoute;
+  "/achievements": typeof AchievementsRoute;
+  "/committee": typeof CommitteeRoute;
+  "/contact": typeof ContactRoute;
+  "/gallery": typeof GalleryRoute;
+  "/registration": typeof RegistrationRoute;
+  "/sponsors": typeof SponsorsRoute;
+  "/moots/$slug": typeof MootsSlugRoute;
+  "/moots": typeof MootsIndexRoute;
 }
 export interface FileRoutesById {
-  __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
-  '/achievements': typeof AchievementsRoute
-  '/committee': typeof CommitteeRoute
-  '/contact': typeof ContactRoute
-  '/gallery': typeof GalleryRoute
-  '/registration': typeof RegistrationRoute
-  '/sponsors': typeof SponsorsRoute
-  '/moots/$slug': typeof MootsSlugRoute
-  '/moots/': typeof MootsIndexRoute
+  __root__: typeof rootRouteImport;
+  "/": typeof IndexRoute;
+  "/achievements": typeof AchievementsRoute;
+  "/committee": typeof CommitteeRoute;
+  "/contact": typeof ContactRoute;
+  "/gallery": typeof GalleryRoute;
+  "/registration": typeof RegistrationRoute;
+  "/sponsors": typeof SponsorsRoute;
+  "/moots/$slug": typeof MootsSlugRoute;
+  "/moots/": typeof MootsIndexRoute;
 }
 export interface FileRouteTypes {
-  fileRoutesByFullPath: FileRoutesByFullPath
+  fileRoutesByFullPath: FileRoutesByFullPath;
   fullPaths:
-    | '/'
-    | '/achievements'
-    | '/committee'
-    | '/contact'
-    | '/gallery'
-    | '/registration'
-    | '/sponsors'
-    | '/moots/$slug'
-    | '/moots/'
-  fileRoutesByTo: FileRoutesByTo
+    | "/"
+    | "/achievements"
+    | "/committee"
+    | "/contact"
+    | "/gallery"
+    | "/registration"
+    | "/sponsors"
+    | "/moots/$slug"
+    | "/moots/";
+  fileRoutesByTo: FileRoutesByTo;
   to:
-    | '/'
-    | '/achievements'
-    | '/committee'
-    | '/contact'
-    | '/gallery'
-    | '/registration'
-    | '/sponsors'
-    | '/moots/$slug'
-    | '/moots'
+    | "/"
+    | "/achievements"
+    | "/committee"
+    | "/contact"
+    | "/gallery"
+    | "/registration"
+    | "/sponsors"
+    | "/moots/$slug"
+    | "/moots";
   id:
-    | '__root__'
-    | '/'
-    | '/achievements'
-    | '/committee'
-    | '/contact'
-    | '/gallery'
-    | '/registration'
-    | '/sponsors'
-    | '/moots/$slug'
-    | '/moots/'
-  fileRoutesById: FileRoutesById
+    | "__root__"
+    | "/"
+    | "/achievements"
+    | "/committee"
+    | "/contact"
+    | "/gallery"
+    | "/registration"
+    | "/sponsors"
+    | "/moots/$slug"
+    | "/moots/";
+  fileRoutesById: FileRoutesById;
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
-  AchievementsRoute: typeof AchievementsRoute
-  CommitteeRoute: typeof CommitteeRoute
-  ContactRoute: typeof ContactRoute
-  GalleryRoute: typeof GalleryRoute
-  RegistrationRoute: typeof RegistrationRoute
-  SponsorsRoute: typeof SponsorsRoute
-  MootsSlugRoute: typeof MootsSlugRoute
-  MootsIndexRoute: typeof MootsIndexRoute
+  IndexRoute: typeof IndexRoute;
+  AchievementsRoute: typeof AchievementsRoute;
+  CommitteeRoute: typeof CommitteeRoute;
+  ContactRoute: typeof ContactRoute;
+  GalleryRoute: typeof GalleryRoute;
+  RegistrationRoute: typeof RegistrationRoute;
+  SponsorsRoute: typeof SponsorsRoute;
+  MootsSlugRoute: typeof MootsSlugRoute;
+  MootsIndexRoute: typeof MootsIndexRoute;
 }
 
-declare module '@tanstack/react-router' {
+declare module "@tanstack/react-router" {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/achievements': {
-      id: '/achievements'
-      path: '/achievements'
-      fullPath: '/achievements'
-      preLoaderRoute: typeof AchievementsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/committee': {
-      id: '/committee'
-      path: '/committee'
-      fullPath: '/committee'
-      preLoaderRoute: typeof CommitteeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gallery': {
-      id: '/gallery'
-      path: '/gallery'
-      fullPath: '/gallery'
-      preLoaderRoute: typeof GalleryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/registration': {
-      id: '/registration'
-      path: '/registration'
-      fullPath: '/registration'
-      preLoaderRoute: typeof RegistrationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sponsors': {
-      id: '/sponsors'
-      path: '/sponsors'
-      fullPath: '/sponsors'
-      preLoaderRoute: typeof SponsorsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/moots/': {
-      id: '/moots/'
-      path: '/moots'
-      fullPath: '/moots/'
-      preLoaderRoute: typeof MootsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/moots/$slug': {
-      id: '/moots/$slug'
-      path: '/moots/$slug'
-      fullPath: '/moots/$slug'
-      preLoaderRoute: typeof MootsSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
+    "/": {
+      id: "/";
+      path: "/";
+      fullPath: "/";
+      preLoaderRoute: typeof IndexRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/achievements": {
+      id: "/achievements";
+      path: "/achievements";
+      fullPath: "/achievements";
+      preLoaderRoute: typeof AchievementsRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/committee": {
+      id: "/committee";
+      path: "/committee";
+      fullPath: "/committee";
+      preLoaderRoute: typeof CommitteeRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/contact": {
+      id: "/contact";
+      path: "/contact";
+      fullPath: "/contact";
+      preLoaderRoute: typeof ContactRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/gallery": {
+      id: "/gallery";
+      path: "/gallery";
+      fullPath: "/gallery";
+      preLoaderRoute: typeof GalleryRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/registration": {
+      id: "/registration";
+      path: "/registration";
+      fullPath: "/registration";
+      preLoaderRoute: typeof RegistrationRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/sponsors": {
+      id: "/sponsors";
+      path: "/sponsors";
+      fullPath: "/sponsors";
+      preLoaderRoute: typeof SponsorsRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/moots/": {
+      id: "/moots/";
+      path: "/moots";
+      fullPath: "/moots/";
+      preLoaderRoute: typeof MootsIndexRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/moots/$slug": {
+      id: "/moots/$slug";
+      path: "/moots/$slug";
+      fullPath: "/moots/$slug";
+      preLoaderRoute: typeof MootsSlugRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
   }
 }
 
@@ -225,7 +225,17 @@ const rootRouteChildren: RootRouteChildren = {
   SponsorsRoute: SponsorsRoute,
   MootsSlugRoute: MootsSlugRoute,
   MootsIndexRoute: MootsIndexRoute,
-}
+};
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
-  ._addFileTypes<FileRouteTypes>()
+  ._addFileTypes<FileRouteTypes>();
+
+import type { getRouter } from "./router.tsx";
+import type { startInstance } from "./start.ts";
+declare module "@tanstack/react-start" {
+  interface Register {
+    ssr: true;
+    router: Awaited<ReturnType<typeof getRouter>>;
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>;
+  }
+}

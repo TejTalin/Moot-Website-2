@@ -6,7 +6,8 @@ export const SOCIETY = {
   tagline: "Advocacy, argued in earnest.",
   email: "convenor@lexexcelsior.edu.in",
   phone: "+91 80 4172 9930",
-  address: "Moot Court Hall, Block C, SVNSL Campus, Nagarbhavi, Bengaluru 560072",
+  address:
+    "Moot Court Hall, Block C, SVNSL Campus, Nagarbhavi, Bengaluru 560072",
 };
 
 export const STATS = [
@@ -57,10 +58,26 @@ export const MOOTS: Moot[] = [
     teams: "36 teams",
     image: "moot-1",
     schedule: [
-      { date: "12 Aug 2026", title: "Registration opens", detail: "Provisional forms accepted through the Society portal." },
-      { date: "20 Sep 2026", title: "Memorial submission", detail: "Soft copies by 23:59 IST; hard copies at registration desk." },
-      { date: "6 Nov 2026", title: "Inauguration & preliminary rounds", detail: "Two preliminary rounds, common exchange of memorials." },
-      { date: "8 Nov 2026", title: "Final round & valedictory", detail: "Final bench, awards and the Chief Justice's address." },
+      {
+        date: "12 Aug 2026",
+        title: "Registration opens",
+        detail: "Provisional forms accepted through the Society portal.",
+      },
+      {
+        date: "20 Sep 2026",
+        title: "Memorial submission",
+        detail: "Soft copies by 23:59 IST; hard copies at registration desk.",
+      },
+      {
+        date: "6 Nov 2026",
+        title: "Inauguration & preliminary rounds",
+        detail: "Two preliminary rounds, common exchange of memorials.",
+      },
+      {
+        date: "8 Nov 2026",
+        title: "Final round & valedictory",
+        detail: "Final bench, awards and the Chief Justice's address.",
+      },
     ],
   },
   {
@@ -84,8 +101,16 @@ export const MOOTS: Moot[] = [
     teams: "24 teams",
     image: "moot-2",
     schedule: [
-      { date: "14 Feb 2025", title: "Preliminary rounds", detail: "Three rounds across six courtrooms." },
-      { date: "16 Feb 2025", title: "Final round", detail: "Won by National Law Institute, Pune." },
+      {
+        date: "14 Feb 2025",
+        title: "Preliminary rounds",
+        detail: "Three rounds across six courtrooms.",
+      },
+      {
+        date: "16 Feb 2025",
+        title: "Final round",
+        detail: "Won by National Law Institute, Pune.",
+      },
     ],
   },
   {
@@ -109,8 +134,16 @@ export const MOOTS: Moot[] = [
     teams: "48 teams",
     image: "moot-3",
     schedule: [
-      { date: "19 Oct 2024", title: "Qualifying rounds", detail: "Four rounds, blind judging." },
-      { date: "20 Oct 2024", title: "Semi-finals & final", detail: "Alumni bench, open to the student body." },
+      {
+        date: "19 Oct 2024",
+        title: "Qualifying rounds",
+        detail: "Four rounds, blind judging.",
+      },
+      {
+        date: "20 Oct 2024",
+        title: "Semi-finals & final",
+        detail: "Alumni bench, open to the student body.",
+      },
     ],
   },
   {
@@ -134,8 +167,16 @@ export const MOOTS: Moot[] = [
     teams: "34 teams",
     image: "moot-4",
     schedule: [
-      { date: "8 Nov 2024", title: "Preliminary rounds", detail: "Two rounds with exchanged memorials." },
-      { date: "10 Nov 2024", title: "Final round", detail: "Won by Government Law College, Kochi." },
+      {
+        date: "8 Nov 2024",
+        title: "Preliminary rounds",
+        detail: "Two rounds with exchanged memorials.",
+      },
+      {
+        date: "10 Nov 2024",
+        title: "Final round",
+        detail: "Won by Government Law College, Kochi.",
+      },
     ],
   },
 ];
@@ -148,10 +189,15 @@ export type Member = {
   tier: string;
 };
 
-export const COMMITTEE_TIERS: { tier: string; blurb: string; members: Member[] }[] = [
+export const COMMITTEE_TIERS: {
+  tier: string;
+  blurb: string;
+  members: Member[];
+}[] = [
   {
     tier: "Office of the President",
-    blurb: "Vested with the Society's academic direction and its standing before the faculty council.",
+    blurb:
+      "Vested with the Society's academic direction and its standing before the faculty council.",
     members: [
       {
         name: "Ananya Raghunathan",
@@ -171,7 +217,8 @@ export const COMMITTEE_TIERS: { tier: string; blurb: string; members: Member[] }
   },
   {
     tier: "Convenors",
-    blurb: "Responsible for competition design, judging panels and the Society's external correspondence.",
+    blurb:
+      "Responsible for competition design, judging panels and the Society's external correspondence.",
     members: [
       {
         name: "Ishita Bhandari",
@@ -198,7 +245,8 @@ export const COMMITTEE_TIERS: { tier: string; blurb: string; members: Member[] }
   },
   {
     tier: "Coordinators",
-    blurb: "The operational core: logistics, records, publications and the courtroom floor itself.",
+    blurb:
+      "The operational core: logistics, records, publications and the courtroom floor itself.",
     members: [
       {
         name: "Kabir Sanghvi",
@@ -313,7 +361,10 @@ export const SPONSOR_TIERS = [
     blurb:
       "The title partner underwrites the national rounds in full — the winners' purse, the visiting bench and the memorial archive.",
     sponsors: [
-      { name: "Kothari & Ranganathan", note: "Advocates & Solicitors, Bengaluru" },
+      {
+        name: "Kothari & Ranganathan",
+        note: "Advocates & Solicitors, Bengaluru",
+      },
     ],
   },
   {
@@ -322,7 +373,10 @@ export const SPONSOR_TIERS = [
       "Knowledge partners supply research access, judging expertise and the doctrinal material behind each proposition.",
     sponsors: [
       { name: "Lexview Reports", note: "Case law and citator access" },
-      { name: "The Indian Law Review", note: "Peer-reviewed publication partner" },
+      {
+        name: "The Indian Law Review",
+        note: "Peer-reviewed publication partner",
+      },
       { name: "Chancery Press", note: "Legal publishing house" },
     ],
   },

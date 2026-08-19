@@ -76,8 +76,9 @@ function Hero() {
             <div aria-hidden="true" className="h-px w-16 bg-gold/70" />
             <p className="mt-6 text-base leading-relaxed text-foreground/80">
               The {SOCIETY.name} is a student-run national body convening moot
-              competitions, memorial clinics and advocacy training for law students
-              across India — and keeping the permanent record of every round argued.
+              competitions, memorial clinics and advocacy training for law
+              students across India — and keeping the permanent record of every
+              round argued.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
@@ -163,7 +164,11 @@ function About() {
                   body: "Sitting advocates, arbitrators and retired judges preside over final rounds each season.",
                 },
               ].map((item, i) => (
-                <Reveal key={item.title} delay={i * 80} className="bg-background p-8">
+                <Reveal
+                  key={item.title}
+                  delay={i * 80}
+                  className="bg-background p-8"
+                >
                   <h3 className="font-display text-2xl">{item.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                     {item.body}
@@ -212,8 +217,12 @@ function FeaturedMoot({ moot }: { moot: (typeof MOOTS)[number] }) {
             </div>
 
             <div className="relative z-10 p-9 sm:p-14">
-              <p className="eyebrow">{moot.edition} · {moot.year}</p>
-              <h2 className="mt-5 text-4xl leading-tight sm:text-5xl">{moot.name}</h2>
+              <p className="eyebrow">
+                {moot.edition} · {moot.year}
+              </p>
+              <h2 className="mt-5 text-4xl leading-tight sm:text-5xl">
+                {moot.name}
+              </h2>
               <div className="rule-gold mt-7" />
               <p className="mt-7 text-sm leading-relaxed text-muted-foreground">
                 {moot.summary}
@@ -230,7 +239,9 @@ function FeaturedMoot({ moot }: { moot: (typeof MOOTS)[number] }) {
                     <dt className="text-[10px] tracking-[0.26em] text-muted-foreground uppercase">
                       {label}
                     </dt>
-                    <dd className="mt-2 font-display text-lg leading-snug">{value}</dd>
+                    <dd className="mt-2 font-display text-lg leading-snug">
+                      {value}
+                    </dd>
                   </div>
                 ))}
               </dl>
@@ -258,7 +269,10 @@ function QuoteStrip() {
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
           {TESTIMONIALS.map((t, i) => (
             <Reveal key={t.author} delay={i * 120}>
-              <p aria-hidden="true" className="font-display text-6xl leading-none text-gold/40">
+              <p
+                aria-hidden="true"
+                className="font-display text-6xl leading-none text-gold/40"
+              >
                 &ldquo;
               </p>
               <blockquote className="mt-2 font-display text-2xl leading-snug italic sm:text-3xl">

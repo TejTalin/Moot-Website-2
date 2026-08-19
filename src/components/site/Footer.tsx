@@ -1,5 +1,12 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, Phone, MapPin, Linkedin, Instagram, Twitter } from "lucide-react";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Linkedin,
+  Instagram,
+  Twitter,
+} from "lucide-react";
 import { NAV_LINKS, SOCIETY } from "@/data/society";
 import { ScalesMotif } from "./Ornaments";
 
@@ -11,11 +18,13 @@ export function Footer() {
         <div className="grid gap-14 lg:grid-cols-[1.4fr_1fr_1fr]">
           <div className="max-w-md">
             <p className="eyebrow">Est. {SOCIETY.founded}</p>
-            <h3 className="mt-5 font-display text-3xl leading-tight">{SOCIETY.name}</h3>
+            <h3 className="mt-5 font-display text-3xl leading-tight">
+              {SOCIETY.name}
+            </h3>
             <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-              A student-run body of {SOCIETY.institution}, constituted to advance the
-              practice of oral advocacy and written pleading among law students across
-              the country.
+              A student-run body of {SOCIETY.institution}, constituted to
+              advance the practice of oral advocacy and written pleading among
+              law students across the country.
             </p>
             <div className="mt-8 flex gap-3">
               {[
@@ -80,9 +89,10 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-muted-foreground/80 md:flex-row md:items-start md:justify-between">
           <p className="max-w-3xl leading-relaxed">
-            Disclaimer: This website is intended solely to provide information about the
-            activities of {SOCIETY.short}. It does not constitute advertising,
-            solicitation or an invitation for professional legal engagement of any kind.
+            Disclaimer: This website is intended solely to provide information
+            about the activities of {SOCIETY.short}. It does not constitute
+            advertising, solicitation or an invitation for professional legal
+            engagement of any kind.
           </p>
           <p className="shrink-0">
             © {new Date().getFullYear()} {SOCIETY.short}. All rights reserved.

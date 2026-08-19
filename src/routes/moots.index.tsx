@@ -17,7 +17,8 @@ export const Route = createFileRoute("/moots/")({
       { property: "og:title", content: "Our Moots — Lex Excelsior" },
       {
         property: "og:description",
-        content: "Upcoming and past editions of the Society's moot court competitions.",
+        content:
+          "Upcoming and past editions of the Society's moot court competitions.",
       },
     ],
   }),
@@ -66,7 +67,8 @@ function Section({
 
       <div
         className={
-          "mt-10 grid gap-8 " + (featured ? "" : "sm:grid-cols-2 lg:grid-cols-3")
+          "mt-10 grid gap-8 " +
+          (featured ? "" : "sm:grid-cols-2 lg:grid-cols-3")
         }
       >
         {moots.map((moot, i) => (
@@ -78,7 +80,8 @@ function Section({
             >
               <div
                 className={
-                  "relative overflow-hidden " + (featured ? "aspect-16/7" : "aspect-4/3")
+                  "relative overflow-hidden " +
+                  (featured ? "aspect-16/7" : "aspect-4/3")
                 }
               >
                 <img
@@ -95,7 +98,11 @@ function Section({
                 </span>
               </div>
 
-              <div className={"relative z-10 " + (featured ? "p-9 sm:p-12" : "p-7")}>
+              <div
+                className={
+                  "relative z-10 " + (featured ? "p-9 sm:p-12" : "p-7")
+                }
+              >
                 <p className="text-[10px] tracking-[0.26em] text-muted-foreground uppercase">
                   {moot.edition}
                 </p>

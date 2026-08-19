@@ -79,7 +79,9 @@ function MootDetail() {
                 <dt className="text-[10px] tracking-[0.26em] text-muted-foreground uppercase">
                   {label}
                 </dt>
-                <dd className="mt-3 font-display text-lg leading-snug">{value}</dd>
+                <dd className="mt-3 font-display text-lg leading-snug">
+                  {value}
+                </dd>
               </div>
             ))}
           </dl>
@@ -101,8 +103,14 @@ function MootDetail() {
               <div className="rule-gold mt-6" />
               <ul className="mt-7 space-y-4">
                 {moot.eligibility.map((rule) => (
-                  <li key={rule} className="flex gap-4 text-sm text-muted-foreground">
-                    <span aria-hidden="true" className="mt-2.5 h-px w-5 shrink-0 bg-gold/70" />
+                  <li
+                    key={rule}
+                    className="flex gap-4 text-sm text-muted-foreground"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="mt-2.5 h-px w-5 shrink-0 bg-gold/70"
+                    />
                     <span>{rule}</span>
                   </li>
                 ))}
@@ -123,7 +131,9 @@ function MootDetail() {
                       {item.date}
                     </p>
                     <h3 className="mt-2 font-display text-xl">{item.title}</h3>
-                    <p className="mt-1.5 text-sm text-muted-foreground">{item.detail}</p>
+                    <p className="mt-1.5 text-sm text-muted-foreground">
+                      {item.detail}
+                    </p>
                   </li>
                 ))}
               </ol>
@@ -148,7 +158,9 @@ function MootDetail() {
                     <span className="flex min-w-0 items-center gap-3">
                       <FileText className="h-4 w-4 shrink-0 text-gold/70" />
                       <span className="min-w-0">
-                        <span className="block truncate text-sm">{doc.label}</span>
+                        <span className="block truncate text-sm">
+                          {doc.label}
+                        </span>
                         <span className="block text-[11px] text-muted-foreground">
                           {doc.meta}
                         </span>
@@ -164,7 +176,9 @@ function MootDetail() {
               <p className="mt-8 text-[10px] tracking-[0.26em] text-muted-foreground uppercase">
                 Awards
               </p>
-              <p className="mt-3 font-display text-2xl leading-snug">{moot.prize}</p>
+              <p className="mt-3 font-display text-2xl leading-snug">
+                {moot.prize}
+              </p>
 
               {moot.status === "upcoming" ? (
                 <Link

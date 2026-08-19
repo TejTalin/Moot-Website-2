@@ -26,11 +26,31 @@ export const Route = createFileRoute("/gallery")({
 });
 
 const PHOTOS = [
-  { key: "moot-3", caption: "Final round bench, Excelsior National XVII", span: "row-span-2" },
-  { key: "moot-1", caption: "The Society's ceremonial scales, Moot Court Hall", span: "" },
-  { key: "about-moot", caption: "Counsel in rebuttal, Vidhi Shastra IX", span: "row-span-2" },
-  { key: "moot-2", caption: "Memorials submitted for the 2025 season", span: "" },
-  { key: "hero-columns", caption: "The colonnade, Block C", span: "row-span-2" },
+  {
+    key: "moot-3",
+    caption: "Final round bench, Excelsior National XVII",
+    span: "row-span-2",
+  },
+  {
+    key: "moot-1",
+    caption: "The Society's ceremonial scales, Moot Court Hall",
+    span: "",
+  },
+  {
+    key: "about-moot",
+    caption: "Counsel in rebuttal, Vidhi Shastra IX",
+    span: "row-span-2",
+  },
+  {
+    key: "moot-2",
+    caption: "Memorials submitted for the 2025 season",
+    span: "",
+  },
+  {
+    key: "hero-columns",
+    caption: "The colonnade, Block C",
+    span: "row-span-2",
+  },
   { key: "moot-4", caption: "Valedictory session, Aequitas XXII", span: "" },
 ];
 
@@ -41,7 +61,8 @@ function Gallery() {
     if (active === null) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setActive(null);
-      if (e.key === "ArrowRight") setActive((i) => ((i ?? 0) + 1) % PHOTOS.length);
+      if (e.key === "ArrowRight")
+        setActive((i) => ((i ?? 0) + 1) % PHOTOS.length);
       if (e.key === "ArrowLeft")
         setActive((i) => ((i ?? 0) - 1 + PHOTOS.length) % PHOTOS.length);
     };
@@ -91,8 +112,8 @@ function Gallery() {
           <Reveal className="grid gap-6 border-b border-border/70 pb-8 lg:grid-cols-[minmax(0,22rem)_1fr] lg:items-end lg:gap-16">
             <h2 className="text-3xl sm:text-4xl">Alumni Spotlight</h2>
             <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Members of the Society remain on its rolls for life. A selection of those
-              now practising, teaching and sitting.
+              Members of the Society remain on its rolls for life. A selection
+              of those now practising, teaching and sitting.
             </p>
           </Reveal>
 

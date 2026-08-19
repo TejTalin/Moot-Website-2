@@ -14,10 +14,14 @@ export const Route = createFileRoute("/achievements")({
         content:
           "The permanent record: winners, runners-up, best memorial and best speaker for every edition administered by the Society.",
       },
-      { property: "og:title", content: "Achievements & Results — Lex Excelsior" },
+      {
+        property: "og:title",
+        content: "Achievements & Results — Lex Excelsior",
+      },
       {
         property: "og:description",
-        content: "Winners, runners-up and individual honours, edition by edition.",
+        content:
+          "Winners, runners-up and individual honours, edition by edition.",
       },
     ],
   }),

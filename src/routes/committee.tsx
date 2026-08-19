@@ -15,7 +15,8 @@ export const Route = createFileRoute("/committee")({
       { property: "og:title", content: "Executive Committee — Lex Excelsior" },
       {
         property: "og:description",
-        content: "Office-bearers, convenors and coordinators of the Society, 2026–27.",
+        content:
+          "Office-bearers, convenors and coordinators of the Society, 2026–27.",
       },
     ],
   }),
@@ -80,8 +81,12 @@ function Committee() {
                       <p className="text-[10px] tracking-[0.26em] text-gold uppercase">
                         {m.role}
                       </p>
-                      <h3 className="mt-3 font-display text-2xl leading-tight">{m.name}</h3>
-                      <p className="mt-2 text-xs text-muted-foreground">{m.year}</p>
+                      <h3 className="mt-3 font-display text-2xl leading-tight">
+                        {m.name}
+                      </h3>
+                      <p className="mt-2 text-xs text-muted-foreground">
+                        {m.year}
+                      </p>
                     </div>
                   </article>
                 </Reveal>

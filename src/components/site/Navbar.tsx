@@ -6,14 +6,27 @@ import { NAV_LINKS, SOCIETY } from "@/data/society";
 
 function Crest({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 48 48" aria-hidden="true" className={className} fill="none">
+    <svg
+      viewBox="0 0 48 48"
+      aria-hidden="true"
+      className={className}
+      fill="none"
+    >
       <path
         d="M24 3l17 6v13c0 11-7.2 19.4-17 23C14.2 41.4 7 33 7 22V9l17-6z"
         stroke="currentColor"
         strokeWidth="1.1"
       />
-      <path d="M24 13v18M17 31h14M15 19h18" stroke="currentColor" strokeWidth="1.1" />
-      <path d="M15 19l-5 8h10l-5-8zM33 19l-5 8h10l-5-8z" stroke="currentColor" strokeWidth="1.1" />
+      <path
+        d="M24 13v18M17 31h14M15 19h18"
+        stroke="currentColor"
+        strokeWidth="1.1"
+      />
+      <path
+        d="M15 19l-5 8h10l-5-8zM33 19l-5 8h10l-5-8z"
+        stroke="currentColor"
+        strokeWidth="1.1"
+      />
     </svg>
   );
 }

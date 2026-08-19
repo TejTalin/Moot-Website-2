@@ -12,7 +12,10 @@ export const Route = createFileRoute("/sponsors")({
         content:
           "The chambers, publishers and institutions that underwrite the Society's competitions, research access and training programme.",
       },
-      { property: "og:title", content: "Sponsors & Knowledge Partners — Lex Excelsior" },
+      {
+        property: "og:title",
+        content: "Sponsors & Knowledge Partners — Lex Excelsior",
+      },
       {
         property: "og:description",
         content: "Title, knowledge and associate partners of the Society.",
@@ -46,7 +49,9 @@ function Sponsors() {
           <section key={tier.tier} className={ti > 0 ? "mt-24" : ""}>
             <Reveal className="grid gap-6 border-b border-border/70 pb-8 lg:grid-cols-[minmax(0,24rem)_1fr] lg:items-end lg:gap-16">
               <div>
-                <p className="eyebrow">Tier {String(ti + 1).padStart(2, "0")}</p>
+                <p className="eyebrow">
+                  Tier {String(ti + 1).padStart(2, "0")}
+                </p>
                 <h2 className="mt-4 text-3xl sm:text-4xl">{tier.tier}</h2>
               </div>
               <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
